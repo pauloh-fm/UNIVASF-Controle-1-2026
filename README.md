@@ -27,7 +27,6 @@ Este repositório contém a documentação, slides, relatório e códigos de sim
 | 💻 [`modelo-problema15b.py`](./modelo-problema15b.py) | **Script Python - Problema 15(b)** (Sistema de 5ª Ordem - Modelagem, Espaço de Estados e Gráficos) |
 | 🖼️ `resposta_degrau_15a.png` | Gráfico da resposta ao degrau gerado para o Problema 15(a) |
 | 🖼️ `resposta_degrau_15b.png` | Gráfico da resposta ao degrau gerado para o Problema 15(b) |
-| 🛠️ [`template-tcc-latex-univasf`](./template-tcc-latex-univasf) | Código-fonte em LaTeX do relatório no padrão UNIVASF |
 
 ---
 
